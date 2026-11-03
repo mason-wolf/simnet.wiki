@@ -2,4 +2,8 @@
 * net user
 * query user
 * systeminfo
-* hostname
+* reg query HKLM\Software\Microsoft\Windows\CurrentVersion\RunOnce
+* reg query HKLM\Software\Microsoft\Windows\CurrentVersion\Run
+* reg query HKLM\System\CurrentControlSet\Services
+* ipconfig
+* arp -a
