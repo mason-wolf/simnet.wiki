@@ -10,3 +10,4 @@
 * Get-WinEvent -LogName System -MaxEvents 20
 * Get-WinEvent -LogName Security -MaxEvents 20
 * Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4688} -MaxEvents 1
+* Get-CimInstance -ClassName Win32_UserAccount -Filter "LocalAccount='True'"
