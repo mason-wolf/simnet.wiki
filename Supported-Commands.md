@@ -9,3 +9,4 @@
 * arp -a
 * Get-WinEvent -LogName System -MaxEvents 20
 * Get-WinEvent -LogName Security -MaxEvents 20
+* Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4688} -MaxEvents 1
