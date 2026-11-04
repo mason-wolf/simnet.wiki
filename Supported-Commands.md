@@ -7,3 +7,5 @@
 * reg query HKLM\System\CurrentControlSet\Services
 * ipconfig
 * arp -a
+* Get-WinEvent -LogName System -MaxEvents 20
+* Get-WinEvent -LogName Security -MaxEvents 20
