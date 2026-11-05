@@ -15,3 +15,6 @@
 * schtasks /create /tn "MyTask" /tr "C:\Windows\System32\cmd.exe /c calc.exe" /sc onstart
 * Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4698} -MaxEvents 20
 * schtasks /run /tn "MyTask"
+* Get-Service
+* sc query
+* net start
