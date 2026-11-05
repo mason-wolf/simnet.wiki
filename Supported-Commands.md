@@ -19,3 +19,5 @@
 * sc create badservice binPath="C:\Windows\System32\cmd.exe /c calc.exe" start=auto DisplayName="badService"
 * sc query
 * net start
+* dir /s /b calc.exe
+* Get-ChildItem -Recurse -Filter calc.exe
