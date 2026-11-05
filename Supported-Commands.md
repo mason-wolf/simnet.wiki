@@ -1,4 +1,5 @@
 * whoami
+* hostname
 * net user
 * query user
 * systeminfo
