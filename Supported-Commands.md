@@ -12,3 +12,5 @@
 * Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4688} -MaxEvents 1
 * Get-CimInstance -ClassName Win32_UserAccount -Filter "LocalAccount='True'"
 * schtasks /create /tn "MyTask" /tr "C:\Windows\System32\cmd.exe /c calc.exe" /sc onstart
+* Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4698} -MaxEvents 20
+* schtasks /run /tn "MyTask"
