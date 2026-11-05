@@ -16,5 +16,6 @@
 * Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4698} -MaxEvents 20
 * schtasks /run /tn "MyTask"
 * Get-Service
+* sc create badservice binPath="C:\Windows\System32\cmd.exe /c calc.exe" start=auto DisplayName="badService"
 * sc query
 * net start
